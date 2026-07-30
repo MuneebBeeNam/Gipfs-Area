@@ -35,8 +35,8 @@ GifArea is a responsive GIF discovery app for finding reactions, exploring trend
 1. Clone the repository and enter the project directory.
 
    ```bash
-   git clone <your-repository-url>
-   cd P6-Giphy-Gifs
+   git clone REPO_URL
+   cd PROJECT_DIRECTORY
    ```
 
 2. Install the dependencies.
@@ -48,7 +48,7 @@ GifArea is a responsive GIF discovery app for finding reactions, exploring trend
 3. Create a `.env` file in the project root.
 
    ```env
-   VITE_GIPHY_API_KEY=your_giphy_api_key
+   VITE_GIPHY_API_KEY=CREATE_YOUR_GIPHY_API
    ```
 
 4. Start the development server.
